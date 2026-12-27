@@ -1,0 +1,6 @@
+{
+  "name": "日常消費記帳分析看板",
+  "description": "動態讀取 CSV 網址的繁體中文日常消費記帳視覺化分析看板，提供統計指標、趨勢與分類圖表、互動篩選及伺服器端 Gemini AI 摘要解讀。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
